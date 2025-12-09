@@ -1,0 +1,151 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+header {
+    width: 100%;
+
+    nav {
+        width: calc(100% - 40px);
+        max-width: 1024px;
+        margin: 0 auto;
+        height: 100px;
+    
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    
+        figure {
+            img {
+                height: 80px;
+            }
+        }
+        .nav {
+            width: 300px;
+    
+            display: flex;
+            justify-content: space-around;
+            gap: 20px;
+    
+            a {
+                text-decoration: none;
+                color: black;
+
+                font-size: 18px;
+            }
+        }
+    }
+
+    .banner {
+        position: relative;
+        height: 50vh;
+        background-image: url('img/bg-estacao.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+
+        div {
+            height: 100%;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 30px;
+            color: white;
+            text-shadow: 2px 2px 2px black;
+        }
+    }
+}
+
+main {
+    width: 100%;
+
+    .sobre-cidade, .pontos-turisticos, .galeria {
+        width: calc(100% - 40px);
+        max-width: 1024px;
+        margin: 20px auto;
+        
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+
+        h2 {
+            text-align: center;
+            margin: 30px;
+            font-size: 35px;
+        }
+        figure {
+            width: 100%;
+            img {
+                width: 100%;
+            }
+        }
+        p{
+            font-size: 16px;
+        }
+        p::first-letter {
+            font-size: 18px;
+            font-weight: 600;
+        }
+        ul {
+            li {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            li::before {
+                content: " ";
+                width: 20px;
+                height: 20px;
+                background: url('img/seta.png');
+                background-size: 20px 20px;
+            }
+        }
+        .fotos {
+            width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+
+            
+            img {
+                flex: 1 1 auto;
+                width: 300px;
+                opacity: .6;
+
+                border: 1px solid black;
+                box-shadow: 0 0 2px 2px black;
+            }
+            img:hover {
+                opacity: 1;
+            }
+        }
+    }
+    .container {
+        background-color: rgba(128, 128, 128, 0.195);
+        padding: 20px 0;
+        }
+    }
+.galeria {
+        p::first-letter {
+            font-size: 16px;
+            font-weight: 400;
+        }
+    }
+footer {
+    height: 50px;
+    background-color: rgb(255, 206, 10);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
